@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://jobchef.fr">
-    <img src="banner.png" alt="JobChef — Menez votre recherche d'emploi comme un chef" />
-  </a>
+  <img width="1200" height="630" alt="meta-banner" src="https://github.com/user-attachments/assets/5b807398-7073-4fbe-8e28-cb1b0af9d2b2" />
 </p>
 
 # Menez votre recherche d'emploi comme un chef 🧑‍🍳
